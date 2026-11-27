@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>引き寄せブロック4タイプ診断｜億り女ちゃん</title>
-<meta name="description" content="引き寄せても現実が変わらないのは、引き寄せブロックのせいかも。あなたのブロックのタイプが30秒で分かります。">
+<title>引き寄せブロック5タイプ診断｜億り女ちゃん</title>
+<meta name="description" content="あなたの願いが叶わない本当の理由、5タイプのどれ？ 全7問・1分で、あなたのタイプと今日の一歩が分かります。">
 <meta name="theme-color" content="#071433">
 <meta property="og:type" content="website">
-<meta property="og:title" content="引き寄せブロック4タイプ診断｜億り女ちゃん">
-<meta property="og:description" content="あなたの願いが叶わない本当の理由、4タイプのどれ？ 全7問・30秒で診断。">
+<meta property="og:title" content="引き寄せブロック5タイプ診断｜億り女ちゃん">
+<meta property="og:description" content="あなたの願いが叶わない本当の理由、5タイプのどれ？ 全7問・1分で診断。">
 <meta property="og:image" content="https://okurijotyan.github.io/img/ogp.jpg">
 <meta property="og:url" content="https://okurijotyan.github.io/shindan/">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,38 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
-<style>.warn{color:#ffd98a;font-weight:700}</style>
+<style>
+.warn{color:#ffd98a;font-weight:700}
+.rcard{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:rgba(7,20,51,.55);margin-top:6px}
+.rcard-h{text-align:center;font-size:13px;letter-spacing:.3em;color:var(--glow2);padding:10px 0;background:linear-gradient(180deg,rgba(245,208,120,.18),rgba(245,208,120,.06));border-bottom:1px solid var(--line)}
+.rimg{display:block;width:210px;height:210px;margin:22px auto 4px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px rgba(246,215,127,.85),0 0 60px rgba(245,208,120,.45)}
+.rcard-b{padding:18px 18px 20px;text-align:center}
+.rname{font-size:23px;line-height:1.5;font-weight:800;color:var(--glow2);text-shadow:0 0 18px rgba(245,208,120,.45);margin-top:2px}
+.rsub{font-size:15px;margin-top:4px}
+.rline{font-size:13px;color:var(--ink2);border-top:1px solid var(--line);margin-top:14px;padding-top:12px;line-height:1.8}
+.rbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:16px}
+.rbox-h{text-align:center;font-size:15px;font-weight:700;color:var(--glow2);margin-bottom:8px}
+.dia{list-style:none}
+.dia li{position:relative;padding-left:20px;font-size:14.5px;margin:6px 0}
+.dia li:before{content:"◆";position:absolute;left:0;top:1px;font-size:10px;color:var(--glow)}
+.step{border-color:var(--line2);background:linear-gradient(135deg,rgba(245,208,120,.14),rgba(245,208,120,.04))}
+.orn{text-align:center;color:var(--glow);letter-spacing:.4em;margin:26px 0 4px;font-size:13px}
+.for{text-align:center;font-size:16px;font-weight:700;margin:26px 0 6px}
+.gcard{border:1px solid var(--line2);border-radius:18px;overflow:hidden;margin-top:12px;background:rgba(7,20,51,.5)}
+.gcard-h{text-align:center;font-weight:700;font-size:15.5px;padding:10px 12px;background:linear-gradient(180deg,rgba(245,208,120,.22),rgba(245,208,120,.08));color:var(--glow2)}
+.gcard img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.gcard-b{padding:14px 16px 16px}
+.gcard-b p{font-size:14px;line-height:1.85;margin:4px 0}
+.gcard-b .em{font-weight:700;color:var(--ink)}
+.gcard-b .hit{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;color:#ffd98a;font-weight:700}
+.note-s{text-align:center;font-size:12.5px;color:var(--ink2);margin-top:10px;line-height:1.8}
+.voice{background:#fbf8f1;color:#2a2a2a;border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.85;margin-top:10px}
+.works{list-style:none;margin-top:6px}
+.works li{border-bottom:1px solid var(--line);padding:12px 2px}
+.works li:last-child{border-bottom:none}
+.works b{display:block;font-size:14.5px;color:var(--ink)}
+.works span{display:block;font-size:13px;color:var(--ink2);margin-top:2px}
+</style>
 </head>
 <body data-root="../">
 <div class="sky"></div><canvas id="stars" aria-hidden="true"></canvas>
@@ -28,16 +59,13 @@
   <!-- はじめ -->
   <section id="intro" class="fade-in">
     <img class="avatar" src="../img/icon.webp" alt="億り女ちゃん" width="104" height="104">
-    <h1 class="mincho" style="font-size:28px">引き寄せブロック<br><em>4タイプ診断</em></h1>
-    <p class="sub">あなたの願いが叶わない本当の理由、<br>4タイプのどれ？</p>
-    <div class="card">
-      <p class="lead">アファメーションも、ノートも、毎日やってる。</p>
-      <p class="lead">なのに、現実はなかなか変わらない。</p>
-      <p class="lead" style="margin-top:10px">……それ、<b>引き寄せブロック</b>が邪魔してます。</p>
-      <p class="lead" style="margin-top:10px">ブロックといってもタイプがあって、億女式では大きく<b>4つ</b>に分類しています。</p>
-      <p class="lead" style="margin-top:10px">全7問・30秒で、あなたのタイプと外し方のヒントが分かります。</p>
+    <h1 class="mincho" style="font-size:28px">引き寄せブロック<br><em>5タイプ診断</em></h1>
+    <p class="sub">あなたの願いが叶わない本当の理由、<br>5タイプのどれ？</p>
+    <div class="card" style="text-align:center">
+      <p class="lead">全7問・1分で、あなたのタイプと<br>今日の一歩が分かります。</p>
+      <p class="lead" style="margin-top:10px">診断が終わったら、結果と一緒に<br>あなたのタイプに合う<br><b>2大特典</b>をご用意しています。</p>
     </div>
-    <button class="btn" id="startbtn" type="button">30秒で診断する<span class="arrow">→</span></button>
+    <button class="btn" id="startbtn" type="button">1分で診断する<span class="arrow">→</span></button>
   </section>
 
   <!-- 質問 -->
@@ -53,46 +81,73 @@
 
   <!-- 結果 -->
   <section id="result" class="hide">
-    <div style="text-align:center"><span class="badge">あなたのタイプ</span></div>
-    <img class="avatar" id="ricon" src="../img/icon.webp" alt="" width="120" height="120" style="width:140px;height:140px;margin:14px auto 8px" onerror="this.src='../img/icon.webp'">
-    <h2 class="rtitle mincho" id="rtitle"></h2>
-    <div class="card">
-      <div id="rbody"></div>
-      <div class="tonight" style="margin-top:16px">
-        <p class="sec-h" style="justify-content:center;margin:0 0 6px">外し方のヒント</p>
-        <div id="rfix"></div>
+    <div class="rcard">
+      <p class="rcard-h">あなたの診断結果</p>
+      <img class="rimg" id="rimg" alt="">
+      <div class="rcard-b">
+        <p class="rname mincho" id="rname"></p>
+        <p class="rsub" id="rsub"></p>
+        <p class="rline" id="rline"></p>
       </div>
     </div>
-    <p class="bridge mincho" id="rnote"></p>
 
-    <!-- オプチャ誘導 -->
-    <div class="offer" id="offer">
-      <div class="offer-body">
-        <p class="offer-h2"><small>オプチャ「秘密の花園」に参加すると</small><strong>2大特典プレゼント</strong></p>
-        <div class="gift">
-          <div>
-            <span class="gift-num">特典 ①</span>
-            <p class="gift-t">引き寄せ体質になる<br>行動チェックリスト（全16項目）</p>
-            <p class="gift-d">参加してすぐ受け取れる。言葉・心・お金・暮らしの4方向から、引き寄せ体質をつくる今日から使えるリスト。</p>
-          </div>
-        </div>
-        <div class="gift">
-          <div>
-            <span class="gift-num">特典 ②</span>
-            <p class="gift-t">誰でも現実がバグる<br>引き寄せ基礎講座</p>
-            <p class="gift-d">手取り14万の私が、年商10億の社長さんから教わったことをまとめました。むずかしい知識はいりません。ワークを順番に進めるだけで、誰でも今日から始められます。</p>
-          </div>
-        </div>
-        <ul class="checks">
-          <li>参加したらすぐ、オプチャのノートから特典①②が受け取れる</li>
-          <li>特典②は、ワークを順番に進めるだけ。むずかしい知識はいらない</li>
-          <li id="offerLi"></li>
-          <li>参加も受け取りも、ぜんぶ無料</li>
-        </ul>
-        <a class="btn chat" id="cta" href="#" target="_blank" rel="noopener">2大特典をオプチャで受け取る<span class="arrow">→</span></a>
-        <p class="cta-sub">タップ → LINEオープンチャットに参加 → ノートからすぐ特典①②が受け取れる。<br>参加5秒・無料・ニックネームOK。<br><span class="warn">※一度退出すると、二度と参加できません。</span></p>
+    <div class="card" id="rbody" style="margin-top:16px"></div>
+
+    <div class="rbox">
+      <p class="rbox-h">こんなことはありませんか</p>
+      <ul class="dia" id="rlike"></ul>
+    </div>
+    <div class="rbox step">
+      <p class="rbox-h">今日の一歩</p>
+      <p style="font-size:14.5px" id="rstep"></p>
+    </div>
+
+    <p class="orn">― ✦ ―</p>
+    <p class="bridge mincho">タイプが分かったら、<br>次は、ほどく一歩。<br><br>今日の一歩から始めて、<br>その続きを、花園でお渡しする<br>2大特典で進めてください。</p>
+
+    <p class="for mincho"><span id="rname2"></span>のあなたへ、<b style="color:var(--glow2)">2大特典</b></p>
+    <div class="gcard">
+      <p class="gcard-h">特典① 引き寄せ体質になる 行動チェックリスト</p>
+      <img src="../img/gift-1.jpg" alt="" onerror="this.remove()">
+      <div class="gcard-b">
+        <p>言葉・心・お金・暮らしの4方向から、今日から使える全16項目。毎日目に入るところに置いておく1枚です。</p>
+        <p class="em">できた項目にチェックするだけ。続けるほど、受け取るのが当たり前になっていきます。</p>
+        <p class="hit" id="rhit1"></p>
       </div>
     </div>
+    <div class="gcard">
+      <p class="gcard-h">特典② 誰でも現実がバグる 引き寄せ基礎講座</p>
+      <img src="../img/gift-2.jpg" alt="" onerror="this.remove()">
+      <div class="gcard-b">
+        <p>手取り14万だった私が、年商10億の社長さんから教わったことを、「ことばを変える→本音を知る→動いて流れに乗る」の3つの段階・11ステップにまとめました。</p>
+        <p class="em">まずは、あなたのタイプに合うSTEPを1つ。そのあと、STEP 1から順番に進めるだけです。</p>
+        <p class="hit" id="rhit2"></p>
+      </div>
+    </div>
+    <a class="btn chat cta" href="#" target="_blank" rel="noopener" style="margin-top:20px">2大特典を受け取る<span class="arrow">→</span></a>
+    <p class="note-s">特典は、オプチャ「秘密の花園」のノートから無料でお渡ししています。<br>ニックネームで参加できます。<br><span class="warn">※一度退出すると、二度と参加できません。</span></p>
+
+    <!-- 参加した方の声（本人の許可が取れた物だけ。VOICES が空なら出さない） -->
+    <div id="voices" class="hide">
+      <p class="for mincho">花園に参加した方の声</p>
+      <div id="vlist"></div>
+      <p class="note-s">※個人の感想です。感じ方には個人差があります。</p>
+    </div>
+
+    <p class="for mincho">さらに花園では、毎朝のワークをお届けしています</p>
+    <p class="note-s" style="margin-top:0">※これまでにお届けしたワークから、ほんの一部をご紹介します</p>
+    <div class="rbox" style="margin-top:10px">
+      <ul class="works">
+        <li><b>お金の口ぐせを、お金と仲良しの言葉に言い直す</b><span>「また減った」が出たとき、その場で言い直せるようになります</span></li>
+        <li><b>払ったお金に「受け取れたもの」と「ありがとう」を添える</b><span>払うたびに「減った」ではなく「受け取った」と感じられるようになります</span></li>
+        <li><b>お財布を、お金がまっすぐ目に入る形に整える</b><span>開くたびに、お金に意識が向くようになります</span></li>
+        <li><b>「お金と仲良くできている証拠」を一日の中で探す</b><span>素通りしていた「もうある」に気づけるようになります</span></li>
+        <li><b>払ったお金で、物以外に受け取った豊かさに気づく</b><span>暖かさや、ほっとする時間も、受け取った豊かさとして数えられるようになります</span></li>
+        <li><b>褒め言葉を、謙遜せずに「ありがとう」で受け取る</b><span>人からの好意を押し返さず、受け取れるようになります</span></li>
+      </ul>
+    </div>
+    <a class="btn chat cta" href="#" target="_blank" rel="noopener" style="margin-top:20px">2大特典を受け取る<span class="arrow">→</span></a>
+    <p class="note-s">特典は、オプチャ「秘密の花園」のノートから無料でお渡ししています。</p>
 
     <div class="share">
       <button id="copylink" type="button">診断リンクをコピーして友達に送る</button>
@@ -100,76 +155,107 @@
     <button class="linkbtn" id="restartbtn" type="button">もう一度診断する</button>
   </section>
 
-  <p class="foot">億り女ちゃん｜引き寄せブロック4タイプ診断</p>
+  <p class="foot">億り女ちゃん｜引き寄せブロック5タイプ診断</p>
 </main>
 
 <script src="../assets/common.js"></script>
 <script type="module" src="../assets/phrase.js"></script>
 <script>
-// 各問4択。1=頑張らないと叶わない／2=不安が先に来る／3=考えすぎて動けない／4=願ったまま待っている。
-// 表示順は毎回ランダム（採点は順番に関係なし）
 var Q = [
   {t:"「叶えたいこと」を思い浮かべた瞬間、最初に出てくるのは？",
    o:[["「そのためには、もっと頑張らなきゃ」と予定を詰めたくなる",1],
       ["「でも、もしダメだったら…」がすぐ横に浮かぶ",2],
       ["「どうやったら叶うんだろう」と、やり方を調べたくなる",3],
-      ["叶った場面をうっとり想像して、そこで満足しちゃう",4]]},
+      ["叶った場面をうっとり想像して、そこで満足しちゃう",4],
+      ["「あの人はもう叶えてるのに」と、誰かの顔が浮かぶ",5]]},
   {t:"引き寄せや金運の情報、どう付き合ってる？",
    o:[["やると決めたら毎日きっちり。できなかった日は自分を責める",1],
       ["「これをしないと運が下がる」系の話を見ると、ドキッとして気になる",2],
       ["保存した投稿がたまる一方で、結局どれが正解か分からない",3],
-      ["読んで「いい話だな」と思って、それで終わることが多い",4]]},
+      ["読んで「いい話だな」と思って、それで終わることが多い",4],
+      ["引き寄せの成功報告を見ると、うれしいより先に「私はまだ」と焦る",5]]},
   {t:"久しぶりに、何の予定もない休日。どう過ごす？",
    o:[["たまった家事や用事を片づけて、気づいたら1日が終わっている",1],
       ["何もしていないと、お金や将来のことを考えて落ち着かない",2],
       ["「有意義に過ごさなきゃ」と考えているうちに、夕方になる",3],
-      ["「こんな休日を過ごせたらな」と理想を想像して、結局いつもどおり",4]]},
+      ["「こんな休日を過ごせたらな」と理想を想像して、結局いつもどおり",4],
+      ["SNSで人の休日を見て、自分の過ごし方が急に色あせる",5]]},
   {t:"夜、布団に入ってから考えていることは？",
    o:[["明日やることの確認と、今日できなかったことの反省",1],
       ["お金・家族・将来…「大丈夫かな」がぐるぐる回る",2],
       ["「あの時こうしていれば」「あれってどういう意味？」の考え直し",3],
-      ["「いつかこうなれたらいいな」と想像して、気持ちよく眠る",4]]},
+      ["「いつかこうなれたらいいな」と想像して、気持ちよく眠る",4],
+      ["今日見た誰かの暮らしと、自分を比べてしまう",5]]},
   {t:"友達が「最近すごく調子いいんだ」と話してくれた。心の中は？",
    o:[["「すごい。私ももっと頑張らないと」",1],
-      ["「いいな…それに比べて私は」と、少し焦る",2],
+      ["「私の番は、本当に来るのかな」と不安になる",2],
       ["「何をしたんだろう。やり方を詳しく聞きたい」",3],
-      ["「いいなぁ。私にもそのうち来るといいな」",4]]},
+      ["「いいなぁ。私にもそのうち来るといいな」",4],
+      ["「おめでとう」と言いながら、差がついた気がして焦る",5]]},
   {t:"誰かに「もう頑張らなくていいよ」と言われたら？",
    o:[["「いや、頑張らないと何も変わらない」と思う",1],
       ["ほっとする反面、「本当に？後で困らない？」と心配になる",2],
       ["「じゃあ、何をすればいいの？」と具体的な方法が気になる",3],
-      ["「よかった〜」とほっとして、そのまま今のペースでいる",4]]},
+      ["「よかった〜」とほっとして、そのまま今のペースでいる",4],
+      ["ほっとするより先に、「みんな先に進んでるのに」と置いていかれる感じがする",5]]},
   {t:"3年後の「理想の私」を思い浮かべると？",
    o:[["「そこまでいくには、今の何倍も頑張らなきゃ」と少し疲れる",1],
       ["浮かべようとすると「現実は厳しい」が邪魔をして、ぼやける",2],
       ["理想がいくつもあって、どれが本当の望みか決めきれない",3],
-      ["細かく浮かんでうっとりする。でも明日の予定はいつもどおり",4]]}
+      ["細かく浮かんでうっとりする。でも明日の予定はいつもどおり",4],
+      ["理想を浮かべるたびに、今の自分と誰かとの差ばかり目について焦る",5]]}
 ];
-var BRIDGE = "診断で分かるのは、<br>あなたの理想を邪魔してる原因だけ。<br><br>でも、原因がわかっただけでは、<br>ブロックは外れません。<br>外すには、正しい知識が必要です。";
 var R = {
-  1:{li:'いま出た<b>「頑張らないと叶わない」タイプ</b>の外し方も、オプチャで随時公開していきます', title:"頑張らないと<br>叶わないと思っているタイプ", note:BRIDGE,
-     body:["あなたのブロックは、<b>「頑張らないと叶わない」</b>と思い込んでいるタイプです。",
-           "叶えたいことがあると、まず自分にムチを入れる。努力も我慢も節約も、ちゃんとできてしまう人。だからこそ、ずっと力が入りっぱなしで、願いが入ってくるすき間がなくなっています。",
-           "3年前の私も、まさにこれでした。手取り14万で、節約と我慢さえすれば何とかなると信じていた頃です。"],
-     fix:["・「やらなくても大丈夫だった」ことを、1日1個見つける","・我慢している節約を1つやめて、そのお金で自分を喜ばせる"]},
-  2:{li:'いま出た<b>「不安が先に来る」タイプ</b>の外し方も、オプチャで随時公開していきます', title:"願うより先に<br>不安が来るタイプ", note:BRIDGE,
-     body:["あなたのブロックは、<b>願うより先に不安が来る</b>タイプです。",
-           "願いを思い浮かべた瞬間、「でも、もしダメだったら」「来月の支払いは」と、不安が横から入ってくる。周りに気を配れて、責任感が強い人ほどこのタイプになります。",
-           "不安で頭がいっぱいの時は、願う余裕そのものが小さくなっています。願う力が弱いんじゃなくて、不安に席を取られているだけなんです。"],
-     fix:["・心配は頭の中で回さず、紙に全部書き出して閉じる","・「もしそうなったら、こうする」を1つだけ決めておく"]},
-  3:{li:'いま出た<b>「考えすぎて動けない」タイプ</b>の外し方も、オプチャで随時公開していきます', title:"考えすぎて<br>動けないタイプ", note:BRIDGE,
-     body:["あなたのブロックは、<b>考えすぎて動けない</b>タイプです。",
-           "保存した投稿、メモ、買った本。知識はたくさんあるのに、「どれが正解？」と考えているうちに日が過ぎていく。真面目で勉強熱心な人ほどこのタイプです。",
-           "足りないのは知識じゃなくて、1つに絞って動くこと。動いた人から、現実が変わっていきます。"],
-     fix:["・保存した情報から1つだけ選んで、今週はそれだけやる","・迷ったら「どっちが正しい？」ではなく「どっちが気分がいい？」で決める"]},
-  4:{li:'いま出た<b>「願ったまま待っている」タイプ</b>の外し方も、オプチャで随時公開していきます', title:"願ったまま<br>待っているタイプ", note:BRIDGE,
-     body:["あなたのブロックは、<b>願ったまま待っている</b>タイプです。",
-           "理想の暮らしを思い描くのは、とても上手。ワクワクする気持ちも、ちゃんと持てている。なのに、思い描いたところで満足して、現実の一歩が後回しになっています。",
-           "引き寄せをがんばっている人ほど、実はこのタイプが多いんです。想像は大事。ただ、想像のあとに小さく動いた人から、現実が変わっていきます。"],
-     fix:["・叶った場面を想像したら、すぐ後に「明日できる1分の行動」を1つ決める","・「いつか」と言っていることを1つ、カレンダーに日付で書く"]}
+  1:{name:"頑張らないと叶わないタイプ", sub:"自分にムチを入れつづける人",
+     line:"金色のリボンで、何重にも結ばれた青いバラのつぼみ。リボンをほどいた時に、花はひらきます。",
+     body:["あなたは、決めたことをやり通せる人です。努力も我慢も節約も、ちゃんとできてしまう。その真面目さは本物です。",
+           "ですが、叶えたいことがあるほど自分にムチを入れて、ずっと力が入りっぱなしになっています。リボンをきつく結んだままでは、届いた好意やチャンスを受け取る余裕がありません。",
+           "3年前の私も、まさにこれでした。手取り14万で、節約と我慢さえすれば何とかなると信じていた頃です。足りなかったのは努力ではなく、力を抜くことでした。"],
+     like:["できなかった日は、自分を責めてしまう","休みの日も、何かしていないと落ち着かない","「もう頑張らなくていい」と言われても、素直に受け取れない"],
+     step:"今日、「やらなきゃ」を1つだけ手放して、その時間をひと息つくことに使ってください。",
+     hit1:"頑張らないと叶わないタイプのあなたは、まず「『やらなきゃ』を1つ手放して、ひと息つく時間にした」から",
+     hit2:"最初に読むのは STEP 10「頑張るより、楽しむ」。結んだリボンを、ゆるめるところです"},
+  2:{name:"願うより先に不安が来るタイプ", sub:"願いの前に、雲がかかる人",
+     line:"金色の三日月に、流れてきた雲。雲の向こうでも、月の光は消えていません。",
+     body:["あなたは、周りに気を配れて、責任感の強い人です。先のことまで考えて、大切な人を守ろうとしてきた。そのやさしさは本物です。",
+           "ですが、願いを思い浮かべた瞬間に、「でも、もしダメだったら」「来月の支払いは」と、不安が横から入ってきます。不安に席を取られて、願う余裕そのものが小さくなっています。",
+           "願う力が弱いのではありません。月にかかった雲のように、光が少し隠れているだけです。"],
+     like:["願いを書こうとすると、「でも…」が先に浮かぶ","「これをしないと運が下がる」系の話を見ると、ドキッとする","夜、お金や将来の「大丈夫かな」が頭の中を回る"],
+     step:"寝る前に、心配ごとを紙に全部書き出して、「今日はここまで」と言って閉じてください。",
+     hit1:"不安が先に来るタイプのあなたは、まず「不安になったら紙に書き出して、『今日はここまで』と閉じた」から",
+     hit2:"最初に読むのは STEP 2「不安も、そのままでいい」。雲を追い払わずに、流れていくのを待つところです"},
+  3:{name:"考えすぎて動けないタイプ", sub:"光の糸が、からまっている人",
+     line:"星座の線のような、金色の光の糸。たくさんあるのに、からまって1本も引き出せない。",
+     body:["あなたは、勉強熱心で、物事を深く考えられる人です。保存した投稿も、メモも、読んだ本もたくさんある。その知りたい気持ちは本物です。",
+           "ですが、「どれが正解？」と考えているうちに日が過ぎて、光の糸がからまったままになっています。知っていることが多いほど、1本を選んで動くのが難しくなってしまうんです。",
+           "足りないのは知識ではありません。からまった中から1本だけ引き出して、動いた人から現実が変わっていきます。"],
+     like:["保存した投稿がたまる一方で、どれから試すか決められない","「有意義に過ごさなきゃ」と考えているうちに、休日が終わる","人の成功を聞くと、やり方を細かく知りたくなる"],
+     step:"保存した情報から、「これならやってみたい」と思うものを1つだけ選んで、今日1分だけ試してください。",
+     hit1:"考えすぎて動けないタイプのあなたは、まず「ランチや飲み物を、値段ではなく『好き』で選んだ」から",
+     hit2:"最初に読むのは STEP 5「本当は、どうしたい？」。正解ではなく、自分の気持ちで1本を選ぶところです"},
+  4:{name:"願ったまま待っているタイプ", sub:"ガラスの中で、咲く日を待つ人",
+     line:"ガラスのドームの中で、静かに光る青いつぼみ。ふたを開けた時に、風が入ってきます。",
+     body:["あなたは、理想の暮らしを思い描くのがとても上手な人です。ワクワクする気持ちも、ちゃんと持てている。その想像する力は本物です。",
+           "ですが、思い描いたところで満足して、現実の一歩が後回しになっています。ガラスのドームに守られたつぼみは、きれいなまま、外の風に触れることがありません。",
+           "思い描く力は、もうあります。あとは、想像のあとに小さく動くこと。動いた人から、現実が変わっていきます。"],
+     like:["叶った場面を想像して、そこで満足してしまう","「いつかこうなれたらいいな」が口ぐせ","ピンときたことを、後回しにして忘れてしまう"],
+     step:"叶った場面を想像したら、その場でできる1分の行動を、すぐに1つやってください。憧れの場所を1つ調べるところからで大丈夫です。",
+     hit1:"願ったまま待っているタイプのあなたは、まず「憧れの人が過ごしていそうな場所に、1回行ってみた」から",
+     hit2:"最初に読むのは STEP 9「ピンときたら、すぐ動く」。ガラスのふたを、開けるところです"},
+  5:{name:"人と比べて焦るタイプ", sub:"鏡の向こうの花を見ている人",
+     line:"金色の手鏡に映るのは、よその庭で咲いた花。あなたのつぼみは、鏡の手前で、ちゃんとふくらんでいます。",
+     body:["あなたは、周りの変化によく気づける人です。人の良さを見つけられて、向上心もある。そのアンテナの良さは本物です。",
+           "ですが、気づけば誰かと自分を比べて、「私はまだ」「私だけ」と焦っています。鏡に映るよその花ばかり見ていると、自分のつぼみがふくらんでいることに気づけません。",
+           "あなたが遅れているのではありません。見ている場所が、自分の庭ではないだけです。"],
+     like:["SNSを見たあと、少し落ち込む","人の成功を聞くと、うれしいより先に焦る","「私だけ取り残されている」と感じることがある"],
+     step:"今日SNSを閉じる前に、自分のところに今日届いたよかったこと（言葉、ごはん、ほっとした時間など）を1つだけ思い出してください。",
+     hit1:"人と比べて焦るタイプのあなたは、まず「人のいいところを1つ見つけて、本人に伝えた」から",
+     hit2:"最初に読むのは STEP 11「人生は、私が主役の物語」。鏡ではなく、自分の物語に目を戻すところです"}
 };
+// 参加した方の声：本人の許可が取れた物だけ入れる（例 {t:"本文", by:"ニックネーム"}）。空のあいだは表示しない
+var VOICES = [];
 
-var i = 0, score = {1:0,2:0,3:0,4:0}, answers = [], view = [];
+var i = 0, score = {1:0,2:0,3:0,4:0,5:0}, answers = [], view = [];
 function $(id){ return document.getElementById(id); }
 function shuffle(a){ a = a.slice(); for (var k = a.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)); var t = a[k]; a[k] = a[j]; a[j] = t; } return a; }
 for (var n = 0; n < Q.length; n++) view.push(shuffle(Q[n].o));
@@ -190,7 +276,6 @@ function render(){
   $("backbtn").classList.toggle("hide", i === 0);
   okuriPhrase($("quiz"));
 }
-// 選んだら、すぐ次の質問へ（ナマケ隊長の診断と同じ動き）
 function choose(type){
   score[type]++; answers.push(type);
   if (i < Q.length - 1) { i++; render(); } else { finish(); }
@@ -199,18 +284,25 @@ function back(){ if (i === 0) return; i--; var last = answers.pop(); score[last]
 
 function finish(){
   $("pfill").style.width = "100%";
-  // 4タイプの中で一番多い物（同点なら、後の質問で選んだほうを優先）
+  // いちばん多く選んだタイプ。同点のときは、同点のタイプの中で、後の質問（Q7→Q1）で選んだほうを優先
+  var max = 0; for (var t in score) if (score[t] > max) max = score[t];
   var best = null;
-  for (var k = answers.length - 1; k >= 0; k--) { var t = answers[k]; if (best === null || score[t] > score[best]) best = t; }
+  for (var k = answers.length - 1; k >= 0; k--) { if (score[answers[k]] === max) { best = answers[k]; break; } }
   var r = R[best];
   $("quiz").classList.add("hide"); $("result").classList.remove("hide");
-  $("ricon").src = "../img/type-" + best + ".jpg";
-  $("rtitle").innerHTML = r.title;
+  $("rimg").src = "../img/type-" + best + ".jpg"; $("rimg").alt = r.name;
+  $("rname").textContent = r.name; $("rname2").textContent = r.name;
+  $("rsub").textContent = r.sub; $("rline").textContent = r.line;
   $("rbody").innerHTML = r.body.map(function(p){ return '<p class="lead">' + p + '</p>'; }).join("");
-  $("rfix").innerHTML = '<ul class="fixlist">' + r.fix.map(function(f){ return '<li>' + f.replace(/^・/, "") + '</li>'; }).join("") + '</ul>';
-  $("rnote").innerHTML = r.note;
-  $("offerLi").innerHTML = r.li;
-  $("cta").href = OKURI.openchat;
+  $("rlike").innerHTML = r.like.map(function(x){ return '<li>' + x + '</li>'; }).join("");
+  $("rstep").textContent = r.step;
+  $("rhit1").textContent = r.hit1; $("rhit2").textContent = r.hit2;
+  if (VOICES.length) {
+    $("vlist").innerHTML = VOICES.map(function(v){ return '<div class="voice">' + v.t + (v.by ? '<br><small>― ' + v.by + '</small>' : '') + '</div>'; }).join("");
+    $("voices").classList.remove("hide");
+  }
+  document.querySelectorAll(".cta").forEach(function(a){ a.href = OKURI.openchat; });
+  document.title = r.name + "｜引き寄せブロック5タイプ診断";
   okuriPhrase($("result"));
   scrollTo(0,0);
 }
