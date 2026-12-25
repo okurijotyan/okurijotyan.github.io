@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#050b1e">
+<title>億女式・金運の封印 詳細診断</title>
+<link rel="icon" href="img/seal.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <section id="intro">
+    <div class="hero"><img src="img/hero.jpg" alt="" width="960" height="1012"></div>
+    <div class="hero-text">
+      <h1><span>億女式・金運の封印</span><b>詳細診断</b></h1>
+      <p class="lede">あなたの金運を眠らせている封印を、30の場面から視ていきます。ご案内した18問では足りなくて、30問に増やしました。</p>
+      <div id="resume" hidden></div>
+      <button class="btn" id="start" type="button">診断をはじめる</button>
+      <p class="fine">30問・5分くらい。途中で閉じても続きからできます。</p>
+    </div>
+    <div class="pad">
+      <h2>答えるときのこと</h2>
+      <p>最近の自分に近いものを、考えこまずに選んでください。その場面が自分の暮らしに無ければ「まったくない」で大丈夫です。</p>
+      <p>固定投稿の簡易診断で見たのは、願いごと全体のクセでした。ここではお金だけに絞って、6つの封印の強さと、2つの封印の組み合わせ、お金のどの場面で出てくるか、どの鍵から始めるかまで視ていきます。</p>
+      <div id="records" hidden></div>
+      <p class="fine left">この診断は、億り女ちゃんが花園の声から作ったものです。心理テストではありません。答えはあなたの端末の中にだけ残り、どこにも送られません。</p>
+    </div>
+  </section>
+
+  <section id="quiz" hidden>
+    <div class="qhead">
+      <button id="back" class="textbtn" type="button">戻る</button>
+      <p id="count"></p>
+    </div>
+    <div class="bar" id="bar" role="progressbar" aria-label="進み具合" aria-valuemin="0" aria-valuemax="30"><i></i><i></i><i></i></div>
+    <div id="qbody">
+      <h2 id="qtext" tabindex="-1"></h2>
+      <div id="opts"></div>
+    </div>
+  </section>
+
+  <section id="pause" hidden>
+    <img src="img/seal.webp" alt="" width="680" height="620">
+    <h2 id="ptitle" tabindex="-1"></h2>
+    <p id="ptext"></p>
+    <button class="btn" id="next" type="button"></button>
+    <button class="textbtn" id="pback" type="button">1つ前の問いに戻る</button>
+  </section>
+
+  <section id="result" hidden></section>
+</main>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-label="結果の画像" hidden>
+  <div class="sheet-in">
+    <p>画像を長押しすると、写真に保存できます。</p>
+    <img id="shot" alt="診断結果をまとめた画像">
+    <div class="sheet-btns">
+      <button class="btn" id="dl" type="button">画像を保存する</button>
+      <button class="textbtn" id="closesheet" type="button">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<noscript><p style="padding:24px">この診断は、JavaScript を使える設定にすると動きます。</p></noscript>
+<script src="phrase.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
