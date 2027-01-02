@@ -299,10 +299,10 @@ const APPLY_URL='https://mosh.jp/products/d6bca5b0-ab99-48fb-abea-0a92a0029832/p
   });
 }
 
-// 最初に開いた時刻をその端末に覚え、3日（72時間）でページを閉じる。受付終了（1/13 23:59）より後にはしない
+// 最初に開いた時刻をその端末に覚え、3日（72時間）でページを閉じる。1/15より後に開いた人も同じ3日間
 // 見本として見る時は、URLの最後に ?mihon を付ける（時刻を覚えない）
 {
-  const KEY='letter_opened',DAY=864e5,LAST=Date.parse('2027-01-13T23:59:59+09:00');
+  const KEY='letter_opened',DAY=864e5;
   const sample=new URLSearchParams(location.search).has('mihon');
   const read=()=>{
     let c=null,s=0;
@@ -316,7 +316,7 @@ const APPLY_URL='https://mosh.jp/products/d6bca5b0-ab99-48fb-abea-0a92a0029832/p
     try{localStorage.setItem(KEY,first)}catch(e){}
     try{document.cookie=KEY+'='+first+';max-age=5184000;path=/;SameSite=Lax'}catch(e){}
   }
-  const end=Math.min(first+3*DAY,LAST),p=n=>String(n).padStart(2,'0');
+  const end=first+3*DAY,p=n=>String(n).padStart(2,'0');
   const d=new Date(end+324e5); // 日本時間
   const until=`${d.getUTCMonth()+1}月${d.getUTCDate()}日（${'日月火水木金土'[d.getUTCDay()]}）${d.getUTCHours()}時${p(d.getUTCMinutes())}分まで`;
   document.querySelectorAll('[data-until]').forEach(e=>e.textContent=until);
